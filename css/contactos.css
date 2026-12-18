@@ -1,0 +1,225 @@
+/* =========================================
+   CONTACTOS.CSS — CARTÃO EDITORIAL E FORMULÁRIO
+========================================= */
+.contactos-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  border: 1px solid var(--line-light, rgba(15, 44, 89, 0.14));
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--bg-surface, #fff);
+}
+
+/* Painel esquerdo (escuro editorial) */
+.contactos-info {
+  background: var(--bg-dark, #050505);
+  color: #fff;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contactos-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.contactos-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.contactos-indicator i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+  display: inline-block;
+}
+
+.contactos-info h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+}
+
+.contactos-details {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--line-dark, rgba(255, 255, 255, 0.14));
+}
+
+.contactos-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line-dark, rgba(255, 255, 255, 0.14));
+  text-decoration: none;
+  color: #fff;
+}
+
+.contactos-detail span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-soft, #4f86c6);
+}
+
+.contactos-detail strong {
+  font-size: 0.96rem;
+  font-weight: 500;
+}
+
+.contactos-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.contactos-socials a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.contactos-socials a:hover {
+  border-color: var(--accent-soft, #4f86c6);
+  background: rgba(15, 44, 89, 0.45);
+}
+
+.contactos-socials svg {
+  width: 18px;
+  height: 18px;
+}
+
+.contactos-note {
+  margin-top: auto;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* Painel direito (formulário) */
+.contactos-form-panel {
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contactos-required {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-dark-muted, #4b5563);
+}
+
+.contactos-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.contactos-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contactos-field.full {
+  grid-column: 1 / -1;
+}
+
+.contactos-field input,
+.contactos-field textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--line-light, rgba(15, 44, 89, 0.18));
+  background: #fff;
+  color: var(--ink-dark, #0b0d12);
+  font: inherit;
+  font-size: 0.92rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contactos-field textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+.contactos-field input:focus,
+.contactos-field textarea:focus {
+  outline: none;
+  border-color: var(--accent, #0f2c59);
+  box-shadow: 0 0 0 3px rgba(15, 44, 89, 0.12);
+}
+
+.contactos-err {
+  min-height: 16px;
+  font-size: 0.76rem;
+  color: #b91c1c;
+}
+
+.contactos-submit {
+  align-self: flex-start;
+  cursor: pointer;
+}
+
+.contactos-privacy {
+  font-size: 0.8rem;
+  color: var(--ink-dark-muted, #4b5563);
+}
+
+.contactos-privacy a {
+  color: var(--accent, #0f2c59);
+  font-weight: 600;
+}
+
+.contactos-status {
+  min-height: 20px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.contactos-status.is-error {
+  color: #b91c1c;
+}
+
+.contactos-status.is-ok {
+  color: var(--accent, #0f2c59);
+}
+
+@media (max-width: 980px) {
+  .contactos-card {
+    grid-template-columns: 1fr;
+  }
+
+  .contactos-info,
+  .contactos-form-panel {
+    padding: 26px;
+  }
+}
+
+@media (max-width: 640px) {
+  .contactos-fields {
+    grid-template-columns: 1fr;
+  }
+}

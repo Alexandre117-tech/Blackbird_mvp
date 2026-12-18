@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Galeria | BlackBird Mídia</title>
+  <meta name="description" content="Galeria visual da BlackBird Mídia: produção audiovisual, painéis LED, cobertura de eventos, identidade visual e plataformas digitais.">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/sobre.css">
+  <link rel="stylesheet" href="css/galeria.css">
+  <script src="./js/main.js"></script>
+  <script src="./js/galeria.js"></script>
+  
+</head>
+
+<body class="home">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <!-- CABEÇALHO -->
+   <!-- Cabeçalho Flutuante Inteligente -->
+  <header class="nav" id="nav">
+    <a class="logo" href="index.html" aria-label="BlackBird Mídia, início">
+      BLA<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10.5"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(0 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(60 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(120 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(180 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(240 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(300 12 12)"/>
+      </svg>KBIRD
+      <small>Mídia</small>
+    </a>
+
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="menuList">Menu</button>
+
+    <ul id="menuList">
+      <li><a href="sobre.html">Sobre nós</a></li>
+      <li><a href="servicos.html">Serviços</a></li>
+      <li><a href="galeria.html">Galeria</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a class="cta-nav" href="contacto.html">Falar Connosco</a></li>
+    </ul>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO ESCURO -->
+    <section class="hero">
+      <span class="side-label">galeria</span>
+
+      <div class="hero-bg-slider" aria-hidden="true">
+        <div class="hero-slide is-active" style="background-image: url(./assets/telaled.jpg);"></div>
+      </div>
+      <div class="hero-bg-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="chip">Arquivo visual</span>
+        <h1>
+          Galeria
+         
+        </h1>
+        <p class="hero-lead">
+          Registos de operação técnica, captação audiovisual, painéis LED, peças de identidade e interfaces desenvolvidas pela BlackBird Mídia.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-solid" href="#acervo">Explorar registos →</a>
+          <a class="btn-line" href="index.html#contacto">Solicitar cobertura</a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-ticker">
+          <span>audiovisual</span> &bull;
+          <span>comunicação e informação</span> &bull;
+          <span>design</span> &bull;
+          <span>websites e sistemas</span> &bull;
+          <span>consultoria</span>
+        </div>
+    </section>
+
+<!-- GALERIA PRINCIPAL — CAPAS DE EVENTOS (FUNDO CLARO) -->
+    <section class="section-light gallery-section" id="acervo">
+      <span class="side-label">acervo</span>
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="chip fade-up">(coberturas e registos)</span>
+            <h2 class="reveal" data-reveal>Eventos realizados.</h2>
+            <p class="values-note">
+              Selecione um evento para abrir o álbum completo com as imagens internas de palco, bastidores e operação.
+            </p>
+          </div>
+
+          <div class="gallery-filters" role="tablist" aria-label="Filtrar eventos por área">
+            <button class="gallery-filter is-active" type="button" data-filter="all">Tudo</button>
+            <button class="gallery-filter" type="button" data-filter="led">Cimeiras e LED</button>
+            <button class="gallery-filter" type="button" data-filter="audiovisual">Festivais e cena</button>
+            <button class="gallery-filter" type="button" data-filter="tech">Portais e eventos</button>
+            <button class="gallery-filter" type="button" data-filter="design">Identidade</button>
+          </div>
+        </div>
+
+        <div class="event-cards-grid" id="eventCardsGrid">
+          <!-- EVENTO 01 -->
+          <article class="event-cover-card fade-up" data-category="led" data-event-id="afglng-2026">
+            <button type="button" class="event-cover-trigger" aria-label="Abrir álbum do evento Africa Gas & LNG Summit 2026">
+              <div class="event-cover-media">
+                <img src="./assets/telaled.jpg" alt="Painel LED e plenário do Africa Gas & LNG Summit 2026" loading="lazy">
+                <span class="event-count-badge">3 fotos</span>
+              </div>
+              <div class="event-cover-body">
+                <span class="event-tag">01 · Cimeira &amp; Operação LED</span>
+                <h3>Africa Gas &amp; LNG Summit 2026</h3>
+                <p>Maputo · Operação de ecrã principal, registo institucional e captação multicâmara.</p>
+                <span class="event-open-cta">Ver álbum interno →</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- EVENTO 02 -->
+          <article class="event-cover-card fade-up" data-category="audiovisual" data-event-id="mozita-2026">
+            <button type="button" class="event-cover-trigger" aria-label="Abrir álbum do evento MOZITA Jazz Festival 2026">
+              <div class="event-cover-media">
+                <img src="./assets/servico-video.jpg" alt="Direcção de cena do MOZITA Jazz Festival 2026" loading="lazy">
+                <span class="event-count-badge">3 fotos</span>
+              </div>
+              <div class="event-cover-body">
+                <span class="event-tag">02 · Festival &amp; Audiovisual</span>
+                <h3>MOZITA Jazz Festival 2026</h3>
+                <p>Maputo · Bastidores de palco, cobertura móvel e integração com portal de bilhetes.</p>
+                <span class="event-open-cta">Ver álbum interno →</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- EVENTO 03 -->
+          <article class="event-cover-card fade-up" data-category="tech" data-event-id="ventura-portal">
+            <button type="button" class="event-cover-trigger" aria-label="Abrir álbum do evento Ventura Portais e Credenciação">
+              <div class="event-cover-media">
+                <img src="./assets/websites.png" alt="Portal de credenciação Ventura" loading="lazy">
+                <span class="event-count-badge">2 fotos</span>
+              </div>
+              <div class="event-cover-body">
+                <span class="event-tag">03 · Operação Digital &amp; Eventos</span>
+                <h3>Ventura · Portais e Credenciação</h3>
+                <p>Maputo · Fluxo de inscrições, emissão de passes e monitorização de acesso.</p>
+                <span class="event-open-cta">Ver álbum interno →</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- DESTAQUE ESCURO (CURADORIA) -->
+    <section class="section-dark gallery-highlight">
+      <span class="side-label">curadoria</span>
+      <div class="wrap philosophy-container">
+        <div>
+          <span class="chip fade-up">(padrão de captura)</span>
+          <h2 class="reveal" data-reveal>Do enquadramento à entrega final.</h2>
+          <p class="values-note fade-up">
+            Cada registo na galeria reflecte o mesmo critério: leitura limpa em ecrãs grandes, fidelidade cromática e continuidade entre imagem, comunicação e produto digital.
+          </p>
+        </div>
+
+        <ul class="phil-list">
+          <li class="phil-item fade-up">
+            <span class="phil-num">01</span>
+            <span class="phil-text"><strong>Palco e LED</strong> — calibração de conteúdos para conferências, cimeiras e lançamentos.</span>
+          </li>
+          <li class="phil-item fade-up">
+            <span class="phil-num">02</span>
+            <span class="phil-text"><strong>Cobertura editorial</strong> — fotografia e vídeo prontos para imprensa, relatórios e redes.</span>
+          </li>
+          <li class="phil-item fade-up">
+            <span class="phil-num">03</span>
+            <span class="phil-text"><strong>Produto digital</strong> — portais de inscrição, bilhética e sistemas integrados à operação.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta" id="contacto-cta">
+      <div class="wrap">
+        <span class="chip fade-up">(próximo registo)</span>
+        <h2 class="reveal" data-reveal>Precisa de cobertura ou produção à medida?</h2>
+        <p class="lead fade-up">
+          Partilhe a data, o local e o formato pretendido para estruturarmos a equipa e o plano técnico.
+        </p>
+        <div class="hero-actions" style="justify-content: center;">
+          <a class="btn-solid fade-up" href="index.html#contacto">Pedir orçamento →</a>
+          <a class="btn-line fade-up" href="projetos.html">Ver projectos</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX -->
+<!-- MODAL DO ÁLBUM DO EVENTO -->
+  <div class="event-modal" id="eventModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalEventTitle">
+    <div class="event-modal-backdrop" data-close></div>
+
+    <div class="event-modal-dialog">
+      <header class="event-modal-header">
+        <div>
+          <span class="event-tag" id="modalEventTag"></span>
+          <h3 id="modalEventTitle"></h3>
+          <p id="modalEventDesc"></p>
+        </div>
+        <button class="event-modal-close" type="button" data-close aria-label="Fechar modal do evento">×</button>
+      </header>
+
+      <div class="event-modal-stage">
+        <button class="modal-nav modal-prev" type="button" id="modalPrev" aria-label="Imagem anterior">‹</button>
+        <figure class="modal-main-figure">
+          <img id="modalMainImg" src="" alt="">
+          <figcaption class="modal-caption">
+            <span id="modalPhotoCounter"></span>
+            <strong id="modalPhotoCaption"></strong>
+          </figcaption>
+        </figure>
+        <button class="modal-nav modal-next" type="button" id="modalNext" aria-label="Próxima imagem">›</button>
+      </div>
+
+      <div class="event-modal-thumbs" id="modalThumbs" role="list" aria-label="Imagens internas do evento"></div>
+    </div>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <span class="side-label">blackbird</span>
+    <div class="wrap foot">
+      <div class="foot-brand">
+        <a class="logo" href="index.html" aria-label="BlackBird Mídia, início">
+          BLA<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10.5"/>
+            <path d="M12 1.5 L18.5 11.5"/>
+            <path d="M12 1.5 L18.5 11.5" transform="rotate(60 12 12)"/>
+            <path d="M12 1.5 L18.5 11.5" transform="rotate(120 12 12)"/>
+            <path d="M12 1.5 L18.5 11.5" transform="rotate(180 12 12)"/>
+            <path d="M12 1.5 L18.5 11.5" transform="rotate(240 12 12)"/>
+            <path d="M12 1.5 L18.5 11.5" transform="rotate(300 12 12)"/>
+          </svg>KBIRD
+          <small>Mídia</small>
+        </a>
+        <p style="margin-top: 12px;">
+          Produção audiovisual, comunicação, design, tecnologia e consultoria em Maputo.
+        </p>
+      </div>
+
+      <nav aria-label="Páginas do rodapé">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre nós</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="servicos.html#audiovisual">Audiovisual</a></li>
+          <li><a href="servicos.html#design">Design e comunicação</a></li>
+          <li><a href="servicos.html#tecnologia">Websites e ERP</a></li>
+          <li><a href="servicos.html#consultoria">Consultoria</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+258847161651">+258 84 7161 651</a></li>
+          <li><a href="mailto:executive@blackbird.com">executive@blackbird.com</a></li>
+          <li>Av. Ho Chi Min, N.º 669</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap legal">
+      <span class="chip">only excellence</span>
+      <span>© <span id="yr">2026</span> BlackBird Mídia. Todos os direitos reservados.</span>
+    </div>
+  </footer>
+
+
+  <script>
+    (() => {
+      const filters = document.querySelectorAll('.gallery-filter');
+      const items = document.querySelectorAll('.gallery-item');
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightboxImg');
+      const lbCat = document.getElementById('lightboxCat');
+      const lbTitle = document.getElementById('lightboxTitle');
+
+      filters.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          filters.forEach((b) => b.classList.toggle('is-active', b === btn));
+          items.forEach((item) => {
+            const match = filter === 'all' || item.dataset.category === filter;
+            item.classList.toggle('is-hidden', !match);
+          });
+        });
+      });
+
+      document.querySelectorAll('.gallery-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const fig = trigger.closest('.gallery-item');
+          const img = trigger.querySelector('img');
+          lbImg.src = img.currentSrc || img.src;
+          lbImg.alt = img.alt;
+          lbCat.textContent = fig.dataset.meta || '';
+          lbTitle.textContent = fig.dataset.title || '';
+          lightbox.classList.add('is-open');
+          lightbox.setAttribute('aria-hidden', 'false');
+        });
+      });
+
+      const closeLightbox = () => {
+        lightbox.classList.remove('is-open');
+        lightbox.setAttribute('aria-hidden', 'true');
+        lbImg.src = '';
+      };
+
+      lightbox.addEventListener('click', (e) => {
+        if (e.target.hasAttribute('data-close')) closeLightbox();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox.classList.contains('is-open')) closeLightbox();
+      });
+    })();
+  </script>
+</body>
+</html>

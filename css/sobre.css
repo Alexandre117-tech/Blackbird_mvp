@@ -1,0 +1,49 @@
+/* Garante que o conteúdo fica acima do overlay e do slider */
+.hero .hero-bg-slider { z-index: 1; }
+.hero .hero-bg-overlay { z-index: 2; }
+.hero .side-label { z-index: 3; bottom: 118px; }
+.hero .hero-content { position: relative; z-index: 4; }
+.hero .hero-bottom { z-index: 4; }
+
+/* Força contraste branco no hero escuro mesmo com tema claro ativo */
+html .hero,
+html .hero :is(h1, h1 .ln2, .hero-lead, .hero-bottom, .hero-ticker, .scroll-down-btn, .btn-line, a, span, p),
+html[data-theme] .hero,
+html[data-theme] .hero :is(h1, h1 .ln2, .hero-lead, .hero-bottom, .hero-ticker, .scroll-down-btn, .btn-line, a, span, p),
+body .hero,
+body .hero :is(h1, h1 .ln2, .hero-lead, .hero-bottom, .hero-ticker, .scroll-down-btn, .btn-line, a, span, p) {
+  color: #ffffff !important;
+}
+
+html .hero .chip,
+body .hero .chip {
+  color: var(--accent-soft, #4f86c6) !important;
+}
+
+html .hero .hero-lead,
+body .hero .hero-lead {
+  color: rgba(255, 255, 255, 0.86) !important;
+}
+
+html .hero h1 .ln2,
+body .hero h1 .ln2 {
+  color: rgba(255, 255, 255, 0.88) !important;
+}
+
+html .hero .btn-line,
+body .hero .btn-line {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  background: rgba(5, 5, 5, 0.45) !important;
+}
+
+/* Header transparente no topo */
+html .nav:not(.solid),
+html .nav:not(.solid) #menuList a:not(.cta-nav) {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+@media (max-width: 980px) {
+  .hero .side-label { display: none !important; }
+}
+
+
