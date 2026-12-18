@@ -7,11 +7,11 @@
   --ink-muted: #9ca3af;
   --ink-dark: #111111;
   --ink-dark-muted: #5f6672;
-  --accent: #0f2c59;        /* azul escuro principal */
-  --accent-hover: #091d3d;  /* azul escuro no hover */
-  --accent-soft: #4f86c6;   /* leitura sobre fundos escuros */
+  --accent: #7f1d1d;        /* vermelho escuro principal */
+  --accent-hover: #450a0a;  /* vermelho escuro no hover */
+  --accent-soft: #f87171;   /* leitura sobre fundos escuros */
   --line-dark: rgba(255, 255, 255, 0.12);
-  --line-light: rgba(15, 44, 89, 0.12);
+  --line-light: rgba(127, 29, 29, 0.14);
   --radius-pill: 999px;
   --max-w: 1240px;
 }
